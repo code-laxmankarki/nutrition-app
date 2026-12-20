@@ -1,0 +1,186 @@
+@media (max-width: 1080px) {
+  .navbar__desktop {
+    gap: 18px;
+  }
+
+  .hero-section__grid {
+    grid-template-columns: minmax(0, 1fr) minmax(380px, 0.85fr);
+  }
+}
+
+@media (max-width: 900px) {
+  .navbar__desktop,
+  .navbar__cta {
+    display: none;
+  }
+
+  .navbar__toggle {
+    display: inline-grid;
+  }
+
+  .hero-section {
+    padding-top: 136px;
+  }
+
+  .hero-section__grid {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+
+  .hero-section__copy {
+    max-width: 680px;
+    text-align: center;
+  }
+
+  .hero-section__actions,
+  .hero-section .app-store-badges {
+    justify-content: center;
+  }
+
+  .hero-section__visual {
+    min-height: 620px;
+  }
+
+  .highlights__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .app-showcase__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .app-showcase-card:last-child {
+    grid-column: 1 / -1;
+    width: calc(50% - 10px);
+    justify-self: center;
+  }
+}
+
+@media (max-width: 640px) {
+  .navbar__inner {
+    height: 68px;
+  }
+
+  .brand {
+    font-size: 0.92rem;
+  }
+
+  .brand__mark {
+    width: 38px;
+    height: 38px;
+  }
+
+  .hero-section {
+    min-height: auto;
+    padding-top: 112px;
+  }
+
+  .hero-section h1 {
+    font-size: clamp(2.55rem, 12vw, 3.5rem);
+  }
+
+  .hero-section__actions {
+    flex-direction: column;
+  }
+
+  .hero-section__actions .button {
+    width: 100%;
+  }
+
+  .hero-section .app-store-badges {
+    justify-content: center;
+  }
+
+  .hero-section .app-store-badges .button {
+    min-width: 148px;
+  }
+
+  .hero-section__visual {
+    min-height: 530px;
+  }
+
+  .hero-phone {
+    width: 238px;
+  }
+
+  .floating-card {
+    transform: scale(0.9);
+  }
+
+  .floating-card--calories {
+    left: -4px;
+  }
+
+  .floating-card--water {
+    right: -8px;
+  }
+
+  .highlights {
+    margin-top: 12px;
+  }
+
+  .highlights__grid,
+  .app-showcase__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .app-showcase-card:last-child {
+    grid-column: auto;
+    width: 100%;
+  }
+
+  .app-showcase-card .smartphone-frame {
+    max-width: 280px;
+  }
+}
+
+@media (max-width: 1080px) {
+  .features__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .nutrition-dashboard__summary { grid-template-columns: 250px 1fr; }
+  .ai-assistant__grid { gap: 32px; }
+  .hydration__grid { gap: 36px; }
+}
+
+@media (max-width: 900px) {
+  .meal-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .meal-card:last-child { grid-column: 1 / -1; width: calc(50% - 9px); justify-self: center; }
+  .nutrition-dashboard__summary { grid-template-columns: 1fr; }
+  .calorie-ring-column { justify-content: center; }
+  .nutrition-dashboard__details { grid-template-columns: 1fr; }
+  .ai-assistant__grid,
+  .hydration__grid { grid-template-columns: 1fr; }
+  .assistant-window { width: min(620px, 100%); justify-self: center; }
+  .hydration__dashboard { width: min(620px, 100%); justify-self: center; }
+  .history-dates { grid-template-columns: repeat(3, 1fr); }
+}
+
+@media (max-width: 640px) {
+  .features__grid,
+  .meal-grid { grid-template-columns: 1fr; }
+  .feature-card { min-height: auto; }
+  .meal-card:last-child { grid-column: auto; width: 100%; }
+  .meal-card__image { height: 210px; }
+  .calorie-ring-column { flex-direction: column; }
+  .calorie-meta { grid-template-columns: 1fr 1fr; width: 100%; text-align: center; }
+  .nutrition-dashboard__panel { padding: 10px; }
+  .chart-card { padding: 12px; }
+  .recipe-modal { padding: 20px; }
+  .recipe-modal__image { height: 180px; }
+  .assistant-window { border-width: 5px; }
+  .assistant-window__messages { min-height: 300px; padding: 14px; }
+  .chat-message { max-width: 90%; }
+  .hydration__dashboard { grid-template-columns: 1fr; justify-items: center; padding: 22px; }
+  .hydration-ring { width: 150px; height: 150px; }
+  .hydration-ring__inner { width: 118px; height: 118px; }
+  .hydration__stats { width: 100%; }
+  .history-summary { grid-template-columns: 1fr; }
+  .history-dates { grid-template-columns: repeat(2, 1fr); }
+  .history-panel__toolbar { justify-content: center; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-phone,
+  .floating-card {
+    animation: none;
+  }
+}
