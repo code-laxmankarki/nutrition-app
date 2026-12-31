@@ -1,0 +1,61 @@
+:root {
+  color-scheme: light;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #23332d;
+  background: #f7f8f5;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  line-height: 1.65;
+}
+
+.legal {
+  width: min(100% - 32px, 860px);
+  margin: 48px auto;
+  padding: clamp(24px, 5vw, 48px);
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 12px 40px rgb(21 61 50 / 8%);
+}
+
+.legal__brand,
+.legal__back {
+  color: #153d32;
+  font-weight: 700;
+}
+
+.legal h1,
+.legal h2 {
+  color: #153d32;
+  line-height: 1.25;
+}
+
+.legal h1 {
+  margin: 24px 0 8px;
+  font-size: clamp(2rem, 5vw, 2.8rem);
+}
+
+.legal h2 {
+  margin-top: 32px;
+  font-size: 1.3rem;
+}
+
+.legal a {
+  color: #17684d;
+}
+
+.legal address {
+  font-style: normal;
+}
+
+.legal__updated {
+  color: #52635c;
+  font-size: 0.95rem;
+}

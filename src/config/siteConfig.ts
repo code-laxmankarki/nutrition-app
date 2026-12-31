@@ -1,14 +1,17 @@
 export const siteConfig = {
-  appName: 'Nutrition & Wellness',
-  shortName: 'NutriWell',
+  appName: 'DietSathii',
+  shortName: 'DietSathii',
   description:
     'Personalized meal plans, nutrition tracking, hydration monitoring and AI nutrition guidance.',
   googlePlayUrl: '#',
   appStoreUrl: '#',
-  contactEmail: '',
+  companyName: 'Noventara Technology',
+  contactEmail: 'support@dietsathii.in',
   contactPhone: '',
-  privacyUrl: '#',
-  termsUrl: '#',
+  registeredAddress:
+    '6339, DOCT CHANDRA WALI GALI, PATEL NAGAR, Orai, Jalaun, Uttar Pradesh, India',
+  privacyUrl: '/privacy-policy.html',
+  termsUrl: '/terms-and-conditions.html',
   social: {
     instagram: '#',
     facebook: '#',

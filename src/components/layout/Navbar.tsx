@@ -41,7 +41,7 @@ export function Navbar() {
     <header className={`navbar${scrolled ? ' navbar--scrolled' : ''}`}>
       <div className="container navbar__inner">
         <a className="brand" href="#home" aria-label={`${siteConfig.appName} home`} onClick={closeMenu}>
-          <span className="brand__mark" aria-hidden="true">N</span>
+          <span className="brand__mark" aria-hidden="true">D</span>
           <span>{siteConfig.appName}</span>
         </a>
 
