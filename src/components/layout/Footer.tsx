@@ -1,4 +1,4 @@
-import { Apple, Globe, Share2, Mail, MapPin, Play } from 'lucide-react'
+import { Apple, Building2, Globe, Share2, Mail, MapPin, Play } from 'lucide-react'
 import { siteConfig } from '../../config/siteConfig'
 import { navigationItems } from '../../data/navigation'
 
@@ -8,7 +8,7 @@ export function Footer() {
       <div className="container footer__grid">
         <div className="footer__brand">
           <a className="brand brand--footer" href="#home">
-            <span className="brand__mark" aria-hidden="true">N</span>
+            <span className="brand__mark" aria-hidden="true">D</span>
             <span>{siteConfig.appName}</span>
           </a>
           <p>{siteConfig.description}</p>
@@ -36,8 +36,9 @@ export function Footer() {
         <div>
           <h3>Contact</h3>
           <ul className="footer__contact">
-            <li><Mail size={16} /> <a href={siteConfig.contactEmail ? `mailto:${siteConfig.contactEmail}` : '#'}>{siteConfig.contactEmail || 'Email coming soon'}</a></li>
-            <li><MapPin size={16} /> <span>Location coming soon</span></li>
+            <li><Building2 size={16} /> <span>{siteConfig.companyName}</span></li>
+            <li><Mail size={16} /> <a href={`mailto:${siteConfig.contactEmail}`}>{siteConfig.contactEmail}</a></li>
+            <li><MapPin size={16} /> <span>{siteConfig.registeredAddress}</span></li>
           </ul>
           <div className="footer__store-links">
             <a href={siteConfig.googlePlayUrl === '#' ? '#download' : siteConfig.googlePlayUrl} aria-label="Google Play"><Play size={16} /> Google Play</a>
@@ -46,7 +47,7 @@ export function Footer() {
         </div>
       </div>
       <div className="container footer__bottom">
-        <span>© {new Date().getFullYear()} {siteConfig.appName}. All rights reserved.</span>
+        <span>©️ {new Date().getFullYear()} {siteConfig.companyName}. All rights reserved. {siteConfig.appName} is a product of {siteConfig.companyName}.</span>
         <div><a href={siteConfig.privacyUrl}>Privacy Policy</a><a href={siteConfig.termsUrl}>Terms &amp; Conditions</a></div>
       </div>
     </footer>

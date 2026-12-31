@@ -4,7 +4,7 @@ export type FAQItem = {
 }
 
 export const faqItems: FAQItem[] = [
-  { question: 'What is the Nutrition & Wellness application?', answer: 'It is a mobile nutrition companion for meal planning, calorie and macronutrient tracking, diet history, AI nutrition guidance and water intake monitoring.' },
+  { question: 'What is the DietSathii application?', answer: 'It is a mobile nutrition companion for meal planning, calorie and macronutrient tracking, diet history, AI nutrition guidance and water intake monitoring. DietSathii is developed and operated by Noventara Technology.' },
   { question: 'How does personalized meal planning work?', answer: 'The application presents daily meal suggestions and saved diet plans based on the nutrition profile and preferences configured in the mobile app.' },
   { question: 'Can I track calories and macronutrients?', answer: 'Yes. The app provides daily calorie targets and tracking views for protein, carbohydrates and fat.' },
   { question: 'How does the AI Nutrition Assistant work?', answer: 'The assistant helps answer nutrition questions and suggest meals, food combinations and recipes. Product demonstrations on this website are illustrative and do not send data to a live AI service.' },
